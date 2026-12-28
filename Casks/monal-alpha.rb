@@ -1,10 +1,10 @@
 cask "monal-alpha" do
-	version "1798439713"
+	version "1798443840"
 
-	sha256 "ba115db5dfa0cefcde7fb03df16cc5aae6af45718a98a422a1c51dd05db84c5c"
+	sha256 "c9cf4604f7f197eb32176057a43575f0efc9317cf7b721ccc9ad13b3dfa1297f"
 
 
-	url "https://downloads.monal-im.org/monal-im/alpha/macOS/Monal.Alpha.tar?dummy=1798439713"
+	url "https://downloads.monal-im.org/monal-im/alpha/macOS/Monal.Alpha.tar?dummy=1798443840"
 	name "Monal.Alpha"
 	homepage "https://github.com/tmolitor-stud-tu/monal.alpha"
 
